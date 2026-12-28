@@ -132,6 +132,7 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
       <p>Interactive social networking application supporting real-time connections, dynamic feeds, social graphs, and media sharing.</p>
       <ul>
         <li>Secure <b>JWT</b> authentication, personalized feeds, follow graphs, likes, and nested comments</li>
+        <li>Real-time bi-directional messaging via <b>WebSockets (WS)</b> with live presence &amp; typing indicators</li>
         <li>Automated image optimization &amp; cloud storage pipeline via <b>Cloudinary</b></li>
         <li>Built with <b>Next.js, NestJS, PostgreSQL, Prisma</b>, and smooth motion transitions</li>
       </ul>
@@ -139,6 +140,7 @@ I am a **Full-Stack Developer** specializing in end-to-end web and mobile applic
         <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" alt="Next.js" />
         <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+           <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white" alt="WebSockets" />
         <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
       </p>
       <p>
